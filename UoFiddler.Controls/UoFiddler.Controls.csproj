@@ -604,7 +604,7 @@
 		<PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
 		<PackageReference Include="System.Drawing.Common" Version="11.0.0" />
 		<PackageReference Include="System.Resources.Extensions" Version="11.0.0" />
-		<PackageReference Include="System.Text.Json" Version="11.0.0" />
+		<PackageReference Include="System.Text.Json" Version="11.0.1" />
 	</ItemGroup>
 	<ItemGroup>
 	  <None Update="Properties\Settings.settings">
